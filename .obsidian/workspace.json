@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Templates/Шаблон анализаа эпизода.md",
+                "file": "02_Notes/Попытка вставить шаблон.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Шаблон анализаа эпизода"
+              "title": "Попытка вставить шаблон"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Templates/Шаблон анализаа эпизода.md",
+                "file": "02_Notes/Попытка вставить шаблон.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,8 +190,9 @@
   },
   "active": "a9ac09b0a4f4f179",
   "lastOpenFiles": [
-    "05_Output/Тезисы для семинара.md",
     "_Templates/Шаблон анализаа эпизода.md",
+    "02_Notes/Попытка вставить шаблон.md",
+    "05_Output/Тезисы для семинара.md",
     "04_Drafts/Черновик основной части.md",
     "03_Projects/План исследования.md",
     "02_Notes/Постепенное формирование лексических навыков по теме здоровья.md",
