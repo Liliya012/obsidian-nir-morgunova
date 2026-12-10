@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "00_Inbox/Первичный материал для исследования.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Первичный материал для исследования"
             }
           }
         ]
@@ -191,6 +191,8 @@
   },
   "active": "a9ac09b0a4f4f179",
   "lastOpenFiles": [
+    "README.md",
+    "00_Inbox/Первичный материал для исследования.md",
     "Без названия.md",
     "_Attachments",
     "_Templates",
@@ -199,7 +201,6 @@
     "03_Projects",
     "02_Notes",
     "01_Literature",
-    "00_Inbox",
-    "README.md"
+    "00_Inbox"
   ]
 }
