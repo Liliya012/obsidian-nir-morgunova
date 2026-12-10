@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02_Notes/Коммуникативная и ценностная функции.md",
+                "file": "03_Projects/План исследования.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Коммуникативная и ценностная функции"
+              "title": "План исследования"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "03_Projects/План исследования.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,8 +174,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -192,6 +191,7 @@
   "active": "a9ac09b0a4f4f179",
   "lastOpenFiles": [
     "02_Notes/Постепенное формирование лексических навыков по теме здоровья.md",
+    "03_Projects/План исследования.md",
     "01_Literature/Попова, Грачёва, Пепеляева 2023.md",
     "02_Notes/Коммуникативная и ценностная функции.md",
     "02_Notes/Лексика здоровья как система.md",
