@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "05_Output/Тезисы для семинара.md",
+                "file": "_Templates/Шаблон анализаа эпизода.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Тезисы для семинара"
+              "title": "Шаблон анализаа эпизода"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "05_Output/Тезисы для семинара.md",
+                "file": "_Templates/Шаблон анализаа эпизода.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,8 +190,9 @@
   },
   "active": "a9ac09b0a4f4f179",
   "lastOpenFiles": [
-    "04_Drafts/Черновик основной части.md",
     "05_Output/Тезисы для семинара.md",
+    "_Templates/Шаблон анализаа эпизода.md",
+    "04_Drafts/Черновик основной части.md",
     "03_Projects/План исследования.md",
     "02_Notes/Постепенное формирование лексических навыков по теме здоровья.md",
     "01_Literature/Попова, Грачёва, Пепеляева 2023.md",
